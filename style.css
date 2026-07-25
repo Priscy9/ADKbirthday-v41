@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0d1117;
+    color:#58f38a;
+    font-family:'JetBrains Mono', monospace;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+}
+
+.terminal{
+    background:#161b22;
+    border-radius:14px;
+    padding:35px;
+    border:1px solid #30363d;
+    box-shadow:0 0 40px rgba(88,243,138,.15);
+}
+
+#typing{
+    white-space:pre-wrap;
+    line-height:1.8;
+    font-size:16px;
+    min-height:300px;
+}
+
+.cursor{
+    display:inline-block;
+    width:10px;
+    animation:blink 1s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0;
+    }
+}
+
+.hidden{
+    display:none;
+}
+
+button{
+    margin:30px auto;
+    display:block;
+    background:#238636;
+    color:white;
+    border:none;
+    padding:16px 34px;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+    font-family:inherit;
+}
+
+button:hover{
+    background:#2ea043;
+    transform:translateY(-2px);
+}
+
+.release,
+.diagnostics,
+.joke{
+    background:#0d1117;
+    padding:20px;
+    border-radius:10px;
+    margin-top:25px;
+    overflow:auto;
+    line-height:1.8;
+    border-left:4px solid #58f38a;
+}
+
+.gift-card{
+    margin-top:35px;
+    text-align:center;
+    padding:30px;
+    border:1px solid #30363d;
+    border-radius:12px;
+    background:#11161d;
+}
+
+.gift-card h2{
+    margin-bottom:20px;
+}
+
+.gift-card p{
+    margin:12px 0;
+}
+
+.gift-card a{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 26px;
+    background:#58f38a;
+    color:#0d1117;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.gift-card a:hover{
+    transform:scale(1.05);
+}
+
+.message{
+    margin-top:45px;
+    line-height:2;
+}
+
+.message h2{
+    margin-bottom:20px;
+}
+
+.message h3{
+    margin-top:30px;
+}
+
+.message p{
+    margin:18px 0;
+}
+
+#easterEgg{
+    margin-top:60px;
+    opacity:0;
+    font-size:11px;
+    transition:2s;
+    white-space:pre-line;
+    text-align:center;
+    color:#58f38a;
+}
+
+.showEgg{
+    opacity:.18;
+}
+
+@media(max-width:768px){
+
+body{
+    padding:15px;
+}
+
+.terminal{
+    padding:20px;
+}
+
+#typing{
+    font-size:14px;
+}
+
+.release,
+.diagnostics,
+.joke{
+    font-size:13px;
+}
+
+button{
+    width:100%;
+}
+
+}
